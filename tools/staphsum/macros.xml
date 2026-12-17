@@ -33,4 +33,10 @@
             }</citation>
         </citations>
     </xml>
+    <xml name="creator">
+        <creator>
+            <organization name="Norwegian Veterinary Institute" url="https://www.vetinst.no/"/>
+            <person givenName="Jeevan Karloss" familyName="Antony Samy" url="https://github.com/ajkarloss"/>
+        </creator>
+    </xml>
 </macros>

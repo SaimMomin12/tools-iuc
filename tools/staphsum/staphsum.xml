@@ -179,4 +179,5 @@ An empty result is not proof of absence of resistance. Review QC warnings
 and the source reports before interpreting results.
     ]]></help>
     <expand macro="citations"/>
+    <expand macro="creator"/>
 </tool>
